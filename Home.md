@@ -21,7 +21,7 @@ You can download or clone this repository to use the algorithms in your own code
 
 bash
 Copy code
-git clone https://github.com/githubusername/repositoryname.git
+git clone https://github.com/riahimk/Combinatorial_Inversion.wiki.git
 For usage instructions, please refer to the individual documentation in each script file.
 
 Further Research
